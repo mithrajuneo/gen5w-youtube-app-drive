@@ -1,54 +1,42 @@
-gen5w-youtube-app (Fork)
+# gen5-SmartTube (Fork)
 
-한국어 | English
+[DeFlight/gen5w-youtube-app](https://github.com/DeFlight/gen5w-youtube-app)를 fork한 프로젝트입니다.
 
-한국어
+> ⚠️ **주행(D) 상태에서도 동작합니다.** 
+> This fork works even while driving.
 
-DeFlight/gen5w-youtube-app을 fork한 프로젝트입니다. 현대·기아·제네시스의 Gen5W 헤드유닛에서 YouTube를 사용하는 앱입니다.
-https://github.com/DeFlight/gen5w-youtube-app
+**[책임]** 모든 책임은 이 앱을 설치한 본인에게 있습니다.
 
-⚠️ 이 fork는 운전 상황에서만 동작합니다. 모든 차량과 환경에서의 동작을 보장하지 않습니다.
+## 법 조항 (도로교통법 제49조 제1항)
 
-동작 조건
-(동작하는 차종 / 연식 / 펌웨어 버전)
-(동작에 필요한 설정이나 상황)
-요구 사항 (원본 기준)
-Gen5W 내비게이션 헤드유닛
-NEMESIS 1.17 이상
-projection.carplay-aa 패키지 (Wireless CarPlay and Improved Android Auto)
-헤드유닛 인터넷 연결 (핫스팟 또는 Wi-Fi)
+| 조항 | 금지 내용 |
+|---|---|
+| 제11호 | 운전자가 볼 수 있는 위치에 영상 표시 |
+| 제11호의2 | 영상표시장치 조작 |
 
-설치 방법은 원본 저장소를 참고하세요.
+## 상황별 단속 여부
 
-주의 사항
-헤드유닛 개조와 설치에 따른 책임은 사용자 본인에게 있습니다.
-운전 중에는 영상을 시청하지 마세요.
-YouTube, Google, 현대, 기아, 제네시스와 무관한 비공식 프로젝트입니다.
-라이선스
+| 상황 | 단속 |
+|---|---|
+| 주행 중 운전석에서 보이는 영상 | ⭕ 대상 |
+| 안 보고 켜두기만 함 | ⭕ 대상 |
+| 조수석용 화면이 운전석에서도 보임 | ⭕ 대상이 될 수 있음 |
+| 차가 멈춰 있음 (신호대기, 주차) | ❌ 제외 |
+| 운전자가 볼 수 없는 뒷좌석 화면 | ❌ 제외 |
+| 길 안내, 교통정보, 재난, 주변 확인 영상 | ❌ 제외 |
 
-원본과 동일하게 MIT 라이선스를 따릅니다. 원작자: DeFlight
+## 처벌
 
-English
+| 차종 | 범칙금 | 벌점 |
+|---|---|---|
+| 승합차 | 7만 원 | 15점 |
+| 승용차 | 6만 원 | 15점 |
+| 이륜차 | 4만 원 | 15점 |
+| 자전거 | 3만 원 | 15점 |
 
-This project is a fork of DeFlight/gen5w-youtube-app, an app for using YouTube on Gen5W head units in Hyundai, Kia and Genesis vehicles.
+## 출처
 
-⚠️ This fork works only Drive conditions. It is not guaranteed to work on every vehicle or setup.
+SmartTube 32.80 APK를 Gen5W 헤드유닛용으로 일부 패치한 비공식 버전입니다.
 
-Working Conditions
-(Supported model / year / firmware version)
-(Required settings or situation)
-Requirements (from the original project)
-Gen5W navigation head unit
-NEMESIS 1.17 or newer
-projection.carplay-aa package (Wireless CarPlay and Improved Android Auto)
-Internet connection on the head unit (hotspot or Wi-Fi)
-
-For installation steps, see the original repository.
-
-Disclaimer
-Modify your head unit and install this app at your own risk.
-Do not watch videos while driving.
-This is an unofficial project, not affiliated with YouTube, Google, Hyundai, Kia or Genesis.
-License
-
-MIT, same as the original project. Original author: DeFlight
+- 원작자: [[DeFlight/gen5w-youtube-app](https://github.com/DeFlight/gen5w-youtube-app)
+- NEMESIS 파일은 포함하지 않으며, 원작자 및 NEMESIS와 무관합니다.
