@@ -1,4 +1,4 @@
-# gen5-SmartTube (Fork)
+# gen5w-youtube-app (Fork)
 
 [DeFlight/gen5w-youtube-app](https://github.com/DeFlight/gen5w-youtube-app)를 fork한 프로젝트입니다.
 
@@ -35,8 +35,7 @@
 | 자전거 | 3만 원 | 15점 |
 
 ## 출처
-
-SmartTube 32.80 APK를 Gen5W 헤드유닛용으로 일부 패치한 비공식 버전입니다.
+APK를 Gen5W 헤드유닛용으로 일부 패치한 비공식 버전입니다.
 
 - 원작자: [[DeFlight/gen5w-youtube-app](https://github.com/DeFlight/gen5w-youtube-app)
 - NEMESIS 파일은 포함하지 않으며, 원작자 및 NEMESIS와 무관합니다.
